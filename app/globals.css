@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+/* Dark obsidian + glowing aura bento theme */
+:root {
+  --bg: #08080a;
+  --surface: rgba(255, 255, 255, 0.05);
+  --surface-solid: #141418;
+  --border: rgba(255, 255, 255, 0.11);
+  --text: #f5f3f0;
+  --muted: #9b9794;
+  --accent: #e86f3a;
+  --accent-soft: rgba(232, 111, 58, 0.18);
+  --success: #5ea882;
+  --highlight: #6f59b8;
+}
+
+@theme inline {
+  --color-paper: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-solid: var(--surface-solid);
+  --color-line: var(--border);
+  --color-ink: var(--text);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-success: var(--success);
+  --color-highlight: var(--highlight);
+  --font-serif: var(--font-fraunces), Georgia, serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100vh;
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+img, video, canvas, svg {
+  max-width: 100%;
+}
+
+/* Base dark glass card with subtle rim highlight */
+.soft-card {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.06) 0%,
+    rgba(255, 255, 255, 0.025) 100%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+/* Signature aura bento cards from your reference image */
+.aura-orange {
+  background:
+    radial-gradient(circle at 20% 95%, rgba(232, 111, 58, 0.55) 0%, transparent 62%),
+    radial-gradient(circle at 85% 15%, rgba(168, 88, 52, 0.25) 0%, transparent 55%),
+    rgba(20, 16, 15, 0.92);
+  border: 1px solid rgba(255, 195, 160, 0.26);
+  box-shadow: inset 0 1px 0 rgba(255, 210, 180, 0.2);
+}
+
+.aura-purple {
+  background:
+    radial-gradient(circle at 75% 20%, rgba(111, 89, 184, 0.58) 0%, transparent 62%),
+    radial-gradient(circle at 15% 90%, rgba(65, 50, 115, 0.35) 0%, transparent 60%),
+    rgba(16, 14, 24, 0.92);
+  border: 1px solid rgba(195, 180, 255, 0.24);
+  box-shadow: inset 0 1px 0 rgba(210, 198, 255, 0.18);
+}
+
+.aura-green {
+  background:
+    radial-gradient(circle at 50% 95%, rgba(78, 152, 116, 0.52) 0%, transparent 62%),
+    radial-gradient(circle at 20% 15%, rgba(42, 86, 66, 0.28) 0%, transparent 55%),
+    rgba(13, 20, 17, 0.92);
+  border: 1px solid rgba(168, 232, 198, 0.24);
+  box-shadow: inset 0 1px 0 rgba(185, 240, 210, 0.18);
+}
+
+.aura-rose {
+  background:
+    radial-gradient(circle at 30% 15%, rgba(178, 78, 102, 0.55) 0%, transparent 60%),
+    radial-gradient(circle at 80% 95%, rgba(145, 72, 128, 0.35) 0%, transparent 62%),
+    rgba(22, 14, 18, 0.92);
+  border: 1px solid rgba(255, 182, 202, 0.24);
+  box-shadow: inset 0 1px 0 rgba(255, 200, 216, 0.18);
+}
+
+.aura-silver {
+  background:
+    radial-gradient(circle at 75% 15%, rgba(220, 224, 235, 0.2) 0%, transparent 58%),
+    radial-gradient(circle at 20% 90%, rgba(120, 125, 140, 0.16) 0%, transparent 60%),
+    rgba(18, 18, 22, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16);
+}
+
+/* Subtle ruled lines for the diary writing area */
+.diary-lines {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent,
+    transparent 31px,
+    rgba(255, 255, 255, 0.08) 32px
+  );
+  line-height: 32px;
+}
